@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Manan Bhardwaj👋
 
-<!--
-**MANANBHARDWAJ99-sketch/MANANBHARDWAJ99-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+💻 Currently learning Python and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤖 Interested in Artificial Intelligence,
+Data Science and Deep Learning.
+
+🌱 Currently working on personal projects.
+
+## Technical Skills
+- Python
+- C
+- Git and GitHub
+- NumPy
+- Pandas
